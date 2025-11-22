@@ -13,8 +13,8 @@ const validarAcceso = () => {
   while (intentos < MAX_INTENTOS) {
     intentos++;
 
-    const usuarioIngresado = prompt(`Intento ${intentos} de ${MAX_INTENTOS} - Usuario:`) || "";
-    const contrasenaIngresada = prompt(`Intento ${intentos} de ${MAX_INTENTOS} - Contraseña:`) || "";
+    const usuarioIngresado = prompt(`Intento ${intentos} de ${MAX_INTENTOS} - Usuario:`);
+    const contrasenaIngresada = prompt(`Intento ${intentos} de ${MAX_INTENTOS} - Contraseña:`);
     const usuario = usuarioIngresado;
     const contrasena = contrasenaIngresada;
 
